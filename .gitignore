@@ -3,3 +3,4 @@ PLANEJAMENTO.md
 
 .env
 *.dump
+data/parquet/

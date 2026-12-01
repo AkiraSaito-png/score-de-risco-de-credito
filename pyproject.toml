@@ -8,9 +8,12 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "lightgbm>=4.7.0",
     "matplotlib>=3.11.2",
     "pandas>=3.1.1",
     "psycopg[binary]>=3.3.9",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
     "sqlalchemy>=2.1.9",
 ]
 
@@ -20,3 +23,9 @@ score-de-risco-de-credito = "score_de_risco_de_credito:main"
 [build-system]
 requires = ["uv_build>=0.12.8,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "nbconvert>=7.17.2",
+    "nbformat>=5.11.1",
+]
